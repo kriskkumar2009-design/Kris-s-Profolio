@@ -119,8 +119,11 @@ footer {
 }
 .project-image {
     display: block;
-    width: 350px;
+    width: 200px;
     max-width: 100%;
     height: auto;
     margin: 15px auto;
 }
+}
+
+

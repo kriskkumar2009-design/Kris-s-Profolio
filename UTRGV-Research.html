@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,71 +8,93 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <header>
-    <nav class="navbar">
-        <h2 class="logo">Kris Kumar</h2>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="About.html">About Me</a></li>
-            <li><a href="Internship.html">Internship</a></li>
-            <li><a class="active" href="UTRGV-Research.html">UTRGV Research</a></li>
-            <li><a href="NASAHUNCH.html">NASA HUNCH</a></li>
-            <li><a href="Skills.html">Skills</a></li>
-        </ul>
+    <h1>Kris Kumar</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="About.html">About Me</a>
+        <a href="Internship.html">Experience</a>
+        <a href="UTRGV-Research.html">UTRGV Research</a>
+        <a href="NASAHUNCH.html">NASA HUNCH</a>
+        <a href="Projects.html">Projects & Skills</a>
+        <a href="Resume.html">Resume & Activities</a>
     </nav>
 </header>
 
-<main class="section">
-    <h2>UTRGV Research</h2>
+<main>
+    <section>
+        <h2>UTRGV Engineering Project</h2>
+        <p>
+            Through the UTRGV Institute for Advanced Manufacturing,
+            I am participating in a project focused on robotic bending.
+            The project involves using engineering data and Python
+            to study how a material changes shape during bending.
+        </p>
+    </section>
 
-    <div class="project-card">
-        <h3>My Research Experience</h3>
+    <section>
+        <h2>Project Question</h2>
         <p>
-            Through my experiences with UTRGV, I have
-            had the opportunity to explore engineering,
-            technology, and manufacturing. I am learning
-            how different tools and processes are used
-            to solve problems.
+            How can training data be used to predict the springback
+            and relaxed shape of a material when different bending
+            parameters are provided?
         </p>
-    </div>
+    </section>
 
-    <div class="project-card">
-        <h3>What I Am Learning</h3>
+    <section>
+        <h2>Purpose</h2>
         <p>
-            I am developing my technical knowledge
-            and learning about different engineering
-            processes. I am also improving my ability
-            to work with others and understand new ideas.
+            The goal is to develop a forward-design system that can
+            estimate a material's final shape using selected input
+            parameters. This can help explore bending configurations
+            that have not been directly included in the original data.
         </p>
-    </div>
+    </section>
 
-    <div class="project-card">
-        <h3>My Goals</h3>
+    <section>
+        <h2>Methods and Tools</h2>
         <p>
-            I want to continue learning about engineering
-            and gain more experience with research.
-            These experiences will help me prepare
-            for college and my future career.
+            I am using Python to process the provided measurements
+            and develop a prediction model. The dataset includes
+            locations along the material, offsets, initial
+            displacements, and profile measurements.
         </p>
-    </div>
+        <p>
+            The processed dataset contains 10,808 measurements,
+            193 locations, 7 offsets, and 4 initial displacement
+            values. It includes unloaded shape and springback
+            profile measurements.
+        </p>
+    </section>
 
-    <div class="project-card">
-        <h3>My Progress</h3>
+    <section>
+        <h2>My Role and Progress</h2>
         <p>
-            <strong>Current status:</strong> In progress.
+            My work includes organizing the data and developing
+            the Python prediction system. I am currently working
+            on adding outputs such as angle, curvature, radius
+            of curvature, and maximum height.
         </p>
         <p>
-            I plan to update this page as I complete
-            more research activities and projects.
+            The forward-design system is still being developed.
+            These outputs are being explored and have not yet
+            been presented as validated results.
         </p>
-    </div>
+    </section>
+
+    <section>
+        <h2>Next Steps and Reflection</h2>
+        <p>
+            My next step is to continue improving the model and
+            test its predictions with different input parameters.
+            This project is helping me understand how programming,
+            data, and engineering can work together.
+        </p>
+    </section>
 </main>
 
 <footer>
-    <p>© <span class="year"></span> Kris Kumar | Student Portfolio</p>
+    <p>Kris Kumar | South Texas ISD Science Academy</p>
 </footer>
-
-<script src="Java.js"></script>
 </body>
 </html>

@@ -392,3 +392,11 @@ footer {
         font-size: 25px;
     }
 }
+.project-image {
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+}
+
+.project-image:active {
+    transform: scale(1.5);
+}

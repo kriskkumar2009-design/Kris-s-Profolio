@@ -8,85 +8,94 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <header>
-    <h1>Projects & Skills</h1>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="About.html">About Me</a>
-        <a href="Internship.html">Experience</a>
-        <a href="UTRGV-Research.html">UTRGV Research</a>
-        <a href="NASAHUNCH.html">NASA HUNCH</a>
-        <a href="Projects.html">Projects & Skills</a>
-        <a href="Resume.html">Resume & Activities</a>
-        <a href="Updates.html">Update Log</a>
+    <nav class="navbar">
+        <a class="logo" href="index.html">Kris Kumar</a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About Me</a></li>
+            <li><a href="Internship.html">Experience</a></li>
+            <li><a href="UTRGV-Research.html">UTRGV Research</a></li>
+            <li><a href="NASAHUNCH.html">NASA HUNCH</a></li>
+            <li><a href="Skills.html">Projects & Skills</a></li>
+            <li><a href="Resume.html">Resume</a></li>
+            <li><a href="Activities.html">Activities</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
     </nav>
 </header>
 
-<main>
+<main class="section">
+    <h1 class="page-title">Projects & Technical Skills</h1>
 
-    <section>
-        <h2>Robotic Bending Prediction System</h2>
+    <div class="project-card">
+        <h2>AI Robotic Bending Prediction System</h2>
         <p>
-            I am working on a Python project through the UTRGV Institute
-            for Advanced Manufacturing. The goal is to use training data
-            to predict the springback and relaxed shape of a bent part.
+            I am developing a Python program that uses robotic
+            bending measurement data to predict springback and
+            the relaxed configuration of a bent part. The project
+            involves data processing, model development, and testing
+            different input parameters.
         </p>
-        <p>
-            I have worked with data processing and prediction models.
-            I am also developing features to calculate the angle,
-            curvature, radius, and maximum height of a curve.
-        </p>
-    </section>
-
-    <section>
-        <h2>NASA HUNCH – LunarLink Locker</h2>
-        <img src="images/LunarLink.jpg"
-             alt="LunarLink Locker team design"
+        <img src="images/Airoboticbendingdata.png"
+             alt="Robotic bending source measurement spreadsheet"
              class="project-image">
+        <p class="image-caption">Example of the source data used in the project.</p>
+        <p><a href="UTRGV-Research.html">View the full research project</a></p>
+    </div>
 
+    <div class="project-card">
+        <h2>NASA HUNCH – LunarLink Locker</h2>
         <p>
-            I worked with my team to design a stackable locker system
-            for the NASA HUNCH PAE² challenge. The design uses panels
-            and connecting parts such as pins, clips, and latches.
+            I worked with my team on a locker design for the
+            NASA HUNCH PAE² project. My main focus was mechanical
+            design and CAD. Our team developed a 3D model and
+            prepared a project presentation board.
         </p>
-        <p>
-            My main role focused on mechanical design and CAD.
-            Our team completed the CAD design and worked toward
-            building a prototype.
-        </p>
-    </section>
+        <img src="images/cad%20box.png"
+             alt="LunarLink Locker CAD model"
+             class="project-image">
+        <p class="image-caption">LunarLink Locker 3D CAD model.</p>
+        <p><a href="NASAHUNCH.html">View the NASA HUNCH project</a></p>
+    </div>
 
-    <section>
-        <h2>Programming Projects</h2>
+    <div class="project-card">
+        <h2>Python and Drone Programming</h2>
         <p>
-            I have created projects using Python and Java.
-            These projects helped me practice coding, debugging,
-            and solving problems.
+            At Nerdvana, I taught students Python programming
+            and helped them learn how code can be used to program
+            drones. This experience helped me practice explaining
+            programming concepts and helping others learn technology.
         </p>
-    </section>
+        <p><a href="Internship.html">Read about my Nerdvana experience</a></p>
+    </div>
 
-    <section>
+    <div class="project-card">
         <h2>Technical Skills</h2>
-        <ul>
-            <li>Python Programming</li>
-            <li>Java Programming</li>
-            <li>Research</li>
-            <li>Problem Solving</li>
-            <li>Project Development</li>
-            <li>Teamwork</li>
-            <li>Communication</li>
-            <li>Adaptability</li>
-            <li>Time Management</li>
-        </ul>
-    </section>
+        <div class="skills-grid">
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">CAD Design</div>
+            <div class="skill">Data Processing</div>
+            <div class="skill">Research</div>
+            <div class="skill">Project Development</div>
+        </div>
+    </div>
 
+    <div class="project-card">
+        <h2>Personal and Professional Skills</h2>
+        <div class="skills-grid">
+            <div class="skill">Teamwork</div>
+            <div class="skill">Problem Solving</div>
+            <div class="skill">Adaptability</div>
+            <div class="skill">Communication</div>
+            <div class="skill">Time Management</div>
+        </div>
+    </div>
 </main>
 
-<footer>
-    <p>Kris Kumar | Student Portfolio</p>
-</footer>
-
+<footer><p>© <span class="year"></span> Kris Kumar | Student Portfolio</p></footer>
+<script src="Javascript.js"></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-
+```css
 /* GENERAL */
 * {
     margin: 0;
@@ -392,41 +392,36 @@ footer {
         font-size: 25px;
     }
 }
-.project-image {
-    cursor: zoom-in;
-    transition: transform 0.3s ease;
-}
 
-.project-image.zoomed {
-    transform: scale(1.7);
-    cursor: zoom-out;
-    position: relative;
-    z-index: 10;
-}
-
-/* Click-to-zoom image viewer */
-.project-image {
+/* IMAGE ZOOM */
+.project-image,
+.resume-image,
+.hero-image img {
     cursor: zoom-in;
 }
 
 .image-viewer {
     display: none;
     position: fixed;
-    z-index: 9999;
     inset: 0;
     background: rgba(0, 0, 0, 0.9);
+    z-index: 99999;
     justify-content: center;
     align-items: center;
     padding: 20px;
-}
-
-.image-viewer img {
-    max-width: 90%;
-    max-height: 90vh;
-    object-fit: contain;
 }
 
 .image-viewer.show {
     display: flex;
     cursor: zoom-out;
 }
+
+.image-viewer img {
+    max-width: 90%;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 6px;
+}
+```

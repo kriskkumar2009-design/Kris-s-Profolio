@@ -397,6 +397,9 @@ footer {
     transition: transform 0.3s ease;
 }
 
-.project-image:active {
-    transform: scale(1.5);
+.project-image.zoomed {
+    transform: scale(1.7);
+    cursor: zoom-out;
+    position: relative;
+    z-index: 10;
 }

@@ -7,6 +7,7 @@
     <title>UTRGV Research | Kris Kumar</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <header>
@@ -26,69 +27,147 @@
 </header>
 
 <main>
+
     <h1 class="page-title">UTRGV Research</h1>
 
     <section class="project-card">
+
         <h2>AI Robotic Bending Prediction System</h2>
 
         <p>
-            I am developing a Python system for a robotic bending
-            project through the UTRGV Institute for Advanced
-            Manufacturing. The goal is to use measurement data
-            to predict the relaxed shape of a material after bending.
+            I am working on a robotic bending project through the
+            UTRGV Institute for Advanced Manufacturing. The project
+            focuses on developing a Python system that predicts how
+            a material will change shape after it is bent.
         </p>
 
         <p>
-            The dataset contains 10,808 measurements, 193 locations,
-            7 offsets, and 4 initial displacement values. The system
-            currently focuses on forward design and predicting
-            springback and relaxed configurations.
+            The main goal is to use measurement data and bending
+            parameters to predict the springback and relaxed
+            configuration of a part. This can help determine how
+            a material will look after the bending process.
         </p>
 
-        <h3>Original Bending Data</h3>
+        <h3>Research Question</h3>
 
         <p>
-            I worked with measurement data containing different
-            initial displacement values and offsets. The data
-            includes the unloaded shape and springback profile.
+            How can measurement data and initial bending parameters
+            be used to predict the final shape of a bent material?
         </p>
 
-        <h3>Python Prediction System</h3>
+        <h3>Why This Project Matters</h3>
 
         <p>
-            I processed the dataset and developed a Python prediction
-            system. It can use input parameters, such as initial
-            displacement and offset, to estimate the resulting
-            configuration along the part.
+            Predicting how a material changes after bending is
+            important in manufacturing. Understanding springback
+            can help improve bending accuracy and make it easier
+            to plan the desired shape before manufacturing.
         </p>
 
-        <h3>Current Goals</h3>
-
-        <ul>
-            <li>Predict the relaxed configuration of a bent part.</li>
-            <li>Estimate springback using the available data.</li>
-            <li>Calculate the angle and curvature of the predicted shape.</li>
-            <li>Determine the radius and maximum height of the curve.</li>
-            <li>Identify where the straight section transitions into a curve.</li>
-        </ul>
     </section>
 
     <section class="project-card">
+
+        <h2>Data Collection and Processing</h2>
+
+        <p>
+            I worked with a dataset containing 10,808 measurements.
+            It includes 193 locations along the part, 7 different
+            offsets, and 4 initial displacement values.
+        </p>
+
+        <p>
+            The dataset contains measurements for the unloaded
+            shape and the springback profile. I used Python to
+            organize and process the information so it could
+            be used by the prediction system.
+        </p>
+
+        <img src="images/BendingData.jpg"
+             alt="Robotic bending measurement data used in the project"
+             class="project-image">
+
+        <p class="image-caption">
+            Robotic bending measurement data used for processing.
+        </p>
+
+    </section>
+
+    <section class="project-card">
+
+        <h2>Python Prediction System</h2>
+
+        <p>
+            I developed a Python-based prediction system that
+            accepts initial displacement and offset values.
+            It uses the processed measurements to estimate
+            the relaxed configuration and springback along
+            the part.
+        </p>
+
+        <p>
+            The system is designed to handle values between
+            the original training measurements, such as a
+            displacement of 1.5 inches with a 3-inch offset.
+            This allows me to explore different bending
+            parameters.
+        </p>
+
+        <img src="images/PythonPrediction.jpg"
+             alt="Python robotic bending prediction system output"
+             class="project-image">
+
+        <p class="image-caption">
+            Python prediction system and its output.
+        </p>
+
+    </section>
+
+    <section class="project-card">
+
+        <h2>Current Progress and Next Steps</h2>
+
+        <p>
+            My current work focuses on forward design. I am
+            developing additional calculations to describe
+            the predicted curve, including its angle, curvature,
+            radius, and maximum height.
+        </p>
+
+        <p>
+            Another goal is to identify where the straight
+            section of the material ends and where the curve
+            begins. These measurements will help describe
+            the shape produced by the bending parameters.
+        </p>
+
+        <p>
+            After completing the forward-design portion,
+            my next stage will be inverse design. This will
+            focus on finding the bending parameters needed
+            to produce a desired shape.
+        </p>
+
+    </section>
+
+    <section class="project-card">
+
         <h2>What I Have Learned</h2>
 
         <p>
-            This project has helped me connect programming,
-            mathematics, and engineering. I have gained experience
-            working with measurement data, building prediction
-            models, and understanding how bending affects a material.
+            Through this project, I have gained experience
+            using Python to process real engineering data
+            and develop a prediction system. I have also
+            learned more about springback, material bending,
+            and how programming can be used in manufacturing.
         </p>
 
         <p>
-            My current work focuses on forward design. In the next
-            stage, I plan to explore inverse design, where the
-            desired shape can be used to determine the bending
-            parameters.
+            This experience has helped me connect computer
+            programming with mechanical engineering and
+            strengthened my problem-solving skills.
         </p>
+
     </section>
 
 </main>

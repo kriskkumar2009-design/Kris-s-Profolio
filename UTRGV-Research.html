@@ -9,93 +9,143 @@
 </head>
 <body>
 <header>
-    <h1>Kris Kumar</h1>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="About.html">About Me</a>
-        <a href="Internship.html">Experience</a>
-        <a href="UTRGV-Research.html">UTRGV Research</a>
-        <a href="NASAHUNCH.html">NASA HUNCH</a>
-        <a href="Projects.html">Projects & Skills</a>
-        <a href="Resume.html">Resume & Activities</a>
-        <a href="Updates.html">Update Log</a>
+    <nav class="navbar">
+        <a class="logo" href="index.html">Kris Kumar</a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About Me</a></li>
+            <li><a href="Internship.html">Experience</a></li>
+            <li><a href="UTRGV-Research.html">UTRGV Research</a></li>
+            <li><a href="NASAHUNCH.html">NASA HUNCH</a></li>
+            <li><a href="Skills.html">Projects & Skills</a></li>
+            <li><a href="Resume.html">Resume</a></li>
+            <li><a href="Activities.html">Activities</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
     </nav>
 </header>
 
-<main>
-    <section>
-        <h2>UTRGV Engineering Project</h2>
-        <p>
-            Through the UTRGV Institute for Advanced Manufacturing,
-            I am participating in a project focused on robotic bending.
-            The project involves using engineering data and Python
-            to study how a material changes shape during bending.
-        </p>
-    </section>
+<main class="section">
+    <h1 class="page-title">UTRGV Research</h1>
 
-    <section>
-        <h2>Project Question</h2>
+    <div class="project-card">
+        <h2>AI Robotic Bending Prediction System</h2>
         <p>
-            How can training data be used to predict the springback
-            and relaxed shape of a material when different bending
-            parameters are provided?
+            My project with the UTRGV Institute for Advanced
+            Manufacturing focuses on creating a Python system
+            for forward design in robotic bending. The goal is
+            to use existing measurement data to predict the
+            springback profile and relaxed configuration of
+            a bent part.
         </p>
-    </section>
+        <p>
+            The system uses input parameters such as initial
+            displacement and offset. It is being developed
+            to estimate results for values that may fall
+            between the measurements already provided.
+        </p>
+    </div>
 
-    <section>
-        <h2>Purpose</h2>
+    <div class="project-card">
+        <h2>Understanding the Data</h2>
         <p>
-            The goal is to develop a forward-design system that can
-            estimate a material's final shape using selected input
-            parameters. This can help explore bending configurations
-            that have not been directly included in the original data.
+            The original data contains measurements at different
+            locations along the part. It is organized by offset
+            from the center and initial displacement values.
+            The data includes unloaded-shape measurements and
+            springback-profile measurements.
         </p>
-    </section>
 
-    <section>
-        <h2>Methods and Tools</h2>
-        <p>
-            I am using Python to process the provided measurements
-            and develop a prediction model. The dataset includes
-            locations along the material, offsets, initial
-            displacements, and profile measurements.
+        <img src="images/Airoboticbendingdata.png"
+             alt="Spreadsheet showing robotic bending measurements by location, offset, and initial displacement"
+             class="project-image">
+
+        <p class="image-caption">
+            Example of the robotic bending measurement data used
+            in the project.
         </p>
+
         <p>
             The processed dataset contains 10,808 measurements,
             193 locations, 7 offsets, and 4 initial displacement
-            values. It includes unloaded shape and springback
-            profile measurements.
+            values. The two profile types in the processed data
+            are Unloaded Shape and Springback Profile.
         </p>
-    </section>
+    </div>
 
-    <section>
-        <h2>My Role and Progress</h2>
+    <div class="project-card">
+        <h2>Python Program</h2>
         <p>
-            My work includes organizing the data and developing
-            the Python prediction system. I am currently working
-            on adding outputs such as angle, curvature, radius
-            of curvature, and maximum height.
+            I use Python to process the measurements and develop
+            the prediction system. The program allows me to enter
+            an initial displacement and offset and generate
+            predicted profile values along the part.
         </p>
-        <p>
-            The forward-design system is still being developed.
-            These outputs are being explored and have not yet
-            been presented as validated results.
-        </p>
-    </section>
 
-    <section>
-        <h2>Next Steps and Reflection</h2>
-        <p>
-            My next step is to continue improving the model and
-            test its predictions with different input parameters.
-            This project is helping me understand how programming,
-            data, and engineering can work together.
+        <img src="images/Airoboticbendingcode.png"
+             alt="Visual Studio Code showing the Python robotic bending prediction program"
+             class="project-image">
+
+        <p class="image-caption">
+            Python development work in Visual Studio Code.
         </p>
-    </section>
+    </div>
+
+    <div class="project-card">
+        <h2>Research Question</h2>
+        <p>
+            How can a Python prediction model use initial
+            displacement and offset values to estimate the
+            springback profile and relaxed configuration
+            of a bent part?
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h2>Methods and Tools</h2>
+        <ul>
+            <li>Work with the provided robotic bending data.</li>
+            <li>Organize measurements by location, offset, and initial displacement.</li>
+            <li>Process the data using Python.</li>
+            <li>Train and test a prediction model.</li>
+            <li>Enter input values and review the predicted profiles.</li>
+            <li>Compare predictions with available measurements.</li>
+        </ul>
+        <p><strong>Tools:</strong> Python, Visual Studio Code, CSV data, and a prediction model.</p>
+    </div>
+
+    <div class="project-card">
+        <h2>Current Progress and Next Steps</h2>
+        <p>
+            I have processed the provided data and developed
+            a working forward-design prediction program.
+            I am continuing to improve the program and its outputs.
+        </p>
+        <p>
+            My next development goals include adding more information
+            about the predicted curve, such as its angle, curvature,
+            radius, and maximum height. I also want the program
+            to identify where the straight section transitions
+            into the curved section.
+        </p>
+        <p class="status-note">
+            Project status: Forward-design development in progress.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h2>What I Am Learning</h2>
+        <p>
+            This project is helping me learn how engineering data
+            can be used in programming and prediction. I am gaining
+            experience with Python, data processing, model testing,
+            and explaining technical results.
+        </p>
+    </div>
 </main>
 
-<footer>
-    <p>Kris Kumar | South Texas ISD Science Academy</p>
-</footer>
+<footer><p>© <span class="year"></span> Kris Kumar | Student Portfolio</p></footer>
+<script src="Javascript.js"></script>
 </body>
 </html>

@@ -9,31 +9,33 @@
 </head>
 <body>
 
-<nav class="navbar">
-    <a class="logo" href="index.html">Kris Kumar</a>
-    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="About.html">About Me</a></li>
-        <li><a href="Internship.html">Experience</a></li>
-        <li><a href="UTRGV-Research.html">UTRGV Research</a></li>
-        <li><a href="NASAHUNCH.html">NASA HUNCH</a></li>
-        <li><a href="Projects.html">Projects & Skills</a></li>
-        <li><a href="Resume.html">Resume</a></li>
-    </ul>
-</nav>
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Kris Kumar</a>
 
-<main class="page-container">
-    <h1>UTRGV Research</h1>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About Me</a></li>
+            <li><a href="Internship.html">Experience</a></li>
+            <li><a href="UTRGV-Research.html" class="active">UTRGV Research</a></li>
+            <li><a href="NASAHUNCH.html">NASA HUNCH</a></li>
+            <li><a href="Projects.html">Projects & Skills</a></li>
+            <li><a href="Resume.html">Resume</a></li>
+        </ul>
+    </nav>
+</header>
 
-    <section class="content-card">
+<main>
+    <h1 class="page-title">UTRGV Research</h1>
+
+    <section class="project-card">
         <h2>AI Robotic Bending Prediction System</h2>
 
         <p>
-            I am developing a Python system for a robotic bending project
-            through the UTRGV Institute for Advanced Manufacturing.
-            The goal is to use measurement data to predict the relaxed
-            shape of a material after bending.
+            I am developing a Python system for a robotic bending
+            project through the UTRGV Institute for Advanced
+            Manufacturing. The goal is to use measurement data
+            to predict the relaxed shape of a material after bending.
         </p>
 
         <p>
@@ -44,33 +46,56 @@
         </p>
 
         <h3>Original Bending Data</h3>
-        <img
-            src="images/Airoboticbendingdata.png"
-            alt="Robotic bending measurement data"
-            class="project-image"
-        >
+
+        <p>
+            I worked with measurement data containing different
+            initial displacement values and offsets. The data
+            includes the unloaded shape and springback profile.
+        </p>
 
         <h3>Python Prediction System</h3>
-        <img
-            src="images/AIRoboticBendingCode.png"
-            alt="Python code for the robotic bending prediction system"
-            class="project-image"
-        >
+
+        <p>
+            I processed the dataset and developed a Python prediction
+            system. It can use input parameters, such as initial
+            displacement and offset, to estimate the resulting
+            configuration along the part.
+        </p>
 
         <h3>Current Goals</h3>
+
         <ul>
-            <li>Predict relaxed configurations and springback.</li>
-            <li>Calculate bending angles and curvature.</li>
-            <li>Determine the radius and maximum height of a curve.</li>
-            <li>Identify where a straight section transitions into a curve.</li>
+            <li>Predict the relaxed configuration of a bent part.</li>
+            <li>Estimate springback using the available data.</li>
+            <li>Calculate the angle and curvature of the predicted shape.</li>
+            <li>Determine the radius and maximum height of the curve.</li>
+            <li>Identify where the straight section transitions into a curve.</li>
         </ul>
     </section>
+
+    <section class="project-card">
+        <h2>What I Have Learned</h2>
+
+        <p>
+            This project has helped me connect programming,
+            mathematics, and engineering. I have gained experience
+            working with measurement data, building prediction
+            models, and understanding how bending affects a material.
+        </p>
+
+        <p>
+            My current work focuses on forward design. In the next
+            stage, I plan to explore inverse design, where the
+            desired shape can be used to determine the bending
+            parameters.
+        </p>
+    </section>
+
 </main>
 
 <footer>
-    <p>© 2026 Kris Kumar</p>
+    <p>Kris Kumar | Student Portfolio</p>
 </footer>
 
-<script src="Javascript.js"></script>
 </body>
 </html>

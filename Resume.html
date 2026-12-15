@@ -4,104 +4,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume & Activities | Kris Kumar</title>
+    <title>Resume | Kris Kumar</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <header>
-    <h1>Resume & Activities</h1>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="About.html">About Me</a>
-        <a href="Internship.html">Experience</a>
-        <a href="UTRGV-Research.html">UTRGV Research</a>
-        <a href="NASAHUNCH.html">NASA HUNCH</a>
-        <a href="Projects.html">Projects & Skills</a>
-        <a href="Resume.html">Resume & Activities</a>
-        <a href="Updates.html">Update Log</a>
+    <nav class="navbar">
+        <a class="logo" href="index.html">Kris Kumar</a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About Me</a></li>
+            <li><a href="Internship.html">Experience</a></li>
+            <li><a href="UTRGV-Research.html">UTRGV Research</a></li>
+            <li><a href="NASAHUNCH.html">NASA HUNCH</a></li>
+            <li><a href="Skills.html">Projects & Skills</a></li>
+            <li><a href="Resume.html">Resume</a></li>
+            <li><a href="Activities.html">Activities</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
     </nav>
 </header>
 
-<main>
+<main class="section">
+    <h1 class="page-title">Resume & Credentials</h1>
 
-    <section>
-        <h2>Resume</h2>
+    <div class="project-card">
+        <h2>My Resume</h2>
         <p>
-            My resume includes my education, technical skills, projects,
-            volunteer experience, and accomplishments.
+            My resume includes my education, skills, projects,
+            volunteer experience, and memberships.
         </p>
-
         <p>
-            <a href="images/Resume.pdf" target="_blank">
+            <a href="files/Resume.pdf" target="_blank">
                 View My Resume (PDF)
             </a>
         </p>
-    </section>
+    </div>
 
-    <section>
+    <div class="project-card">
         <h2>Education</h2>
-        <h3>South Texas ISD Science Academy</h3>
+        <p><strong>South Texas ISD Science Academy</strong></p>
         <p>Expected Graduation: May 2028</p>
-    </section>
+    </div>
 
-    <section>
+    <div class="project-card">
         <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill">Teamwork</div>
+            <div class="skill">Problem Solving</div>
+            <div class="skill">Adaptability</div>
+            <div class="skill">Communication</div>
+            <div class="skill">Time Management</div>
+            <div class="skill">Python Programming</div>
+            <div class="skill">Java Programming</div>
+            <div class="skill">Research</div>
+            <div class="skill">Project Development</div>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <h2>Projects</h2>
         <ul>
-            <li>Teamwork</li>
-            <li>Problem Solving</li>
-            <li>Adaptability</li>
-            <li>Communication</li>
-            <li>Time Management</li>
-            <li>Python Programming</li>
-            <li>Java Programming</li>
-            <li>Research</li>
-            <li>Project Development</li>
+            <li>AI Robotic Bending Prediction System – UTRGV</li>
+            <li>LunarLink Locker – NASA HUNCH</li>
+            <li>Python and Java programming projects</li>
         </ul>
-    </section>
+    </div>
 
-    <section>
-        <h2>Activities and Memberships</h2>
+    <div class="project-card">
+        <h2>Certifications and Memberships</h2>
         <ul>
-            <li>National Junior Honor Society (2023–2024)</li>
-            <li>National Honor Society (2026)</li>
-            <li>Robotics (2024–2026)</li>
-            <li>Golf (Second Semester, 2026)</li>
+            <li>Certified Java Developer – Level 1</li>
+            <li>National Honor Society – Member</li>
         </ul>
-    </section>
+    </div>
 
-    <section>
-        <h2>Volunteer Experience</h2>
-        <h3>Gujarati Samaj of the Rio Grande Valley (GRSGV)</h3>
-        <p>Volunteer | November 2024–Present</p>
-        <ul>
-            <li>Helped community members access needed resources.</li>
-            <li>Supported community activities and events.</li>
-            <li>Helped organize donation drives and food bank operations.</li>
-        </ul>
-    </section>
-
-    <section>
-        <h2>Certifications</h2>
-        <ul>
-            <li>Certified Java Developer — Level 1</li>
-        </ul>
-    </section>
-
-    <section>
-        <h2>Contact</h2>
-        <p>
-            For school-related or professional inquiries, please use
-            the contact method provided through my school.
-        </p>
-    </section>
-
+    <div class="project-card">
+        <h2>Languages</h2>
+        <p>English – Advanced</p>
+    </div>
 </main>
 
-<footer>
-    <p>Kris Kumar | Student Portfolio</p>
-</footer>
-
+<footer><p>© <span class="year"></span> Kris Kumar | Student Portfolio</p></footer>
+<script src="Javascript.js"></script>
 </body>
 </html>

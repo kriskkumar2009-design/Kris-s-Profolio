@@ -9,80 +9,102 @@
 </head>
 <body>
 <header>
-    <h1>Kris Kumar</h1>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="About.html">About Me</a>
-        <a href="Internship.html">Experience</a>
-        <a href="UTRGV-Research.html">UTRGV Research</a>
-        <a href="NASAHUNCH.html">NASA HUNCH</a>
-        <a href="Projects.html">Projects & Skills</a>
-        <a href="Resume.html">Resume & Activities</a>
-        <a href="Updates.html">Update Log</a>
+    <nav class="navbar">
+        <a class="logo" href="index.html">Kris Kumar</a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About Me</a></li>
+            <li><a href="Internship.html">Experience</a></li>
+            <li><a href="UTRGV-Research.html">UTRGV Research</a></li>
+            <li><a href="NASAHUNCH.html">NASA HUNCH</a></li>
+            <li><a href="Skills.html">Projects & Skills</a></li>
+            <li><a href="Resume.html">Resume</a></li>
+            <li><a href="Activities.html">Activities</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
     </nav>
 </header>
 
-<main>
-    <section>
-        <h2>Engineering Experience</h2>
-        <p>
-            I am participating in an engineering externship through the
-            UTRGV Institute for Advanced Manufacturing. This experience
-            gives me an opportunity to learn about manufacturing,
-            engineering design, and robotics while working with a team.
-        </p>
-    </section>
+<main class="section">
+    <h1 class="page-title">Experience</h1>
 
-    <section>
-        <h2>Robotic Bending Project</h2>
+    <div class="project-card">
+        <h2>UTRGV Institute for Advanced Manufacturing</h2>
         <p>
-            My team is working on a robotic bending prediction project.
-            My focus is mechanical design and CAD, while also developing
-            a Python system that uses training data to predict material
-            springback and its relaxed shape.
+            Through the UTRGV Institute for Advanced Manufacturing,
+            I have been learning about engineering, manufacturing,
+            and automation. My current project focuses on developing
+            a Python-based robotic bending prediction system.
         </p>
         <p>
-            I have worked with data that includes different initial
-            displacements and offsets. I am using Python to organize
-            the measurements and build a forward-design prediction
-            system. The project is still in progress.
+            I work with measurement data and use Python to organize
+            the information and develop a model that predicts
+            springback and the relaxed shape of a bent part.
+        </p>
+        <h3>My Work</h3>
+        <ul>
+            <li>Organized and processed the provided bending data.</li>
+            <li>Worked with different initial displacement and offset values.</li>
+            <li>Developed and tested Python prediction code.</li>
+            <li>Worked on adding curve information such as angle and curvature.</li>
+        </ul>
+        <p><strong>Current status:</strong> Forward-design development is in progress.</p>
+        <p><a href="UTRGV-Research.html">View my UTRGV research project</a></p>
+    </div>
+
+    <div class="project-card">
+        <h2>Nerdvana – Python and Drone Programming</h2>
+        <p>
+            At Nerdvana, I taught students how to learn Python
+            programming and use it with drones. I introduced
+            programming concepts and helped students understand
+            how written code can give instructions to a drone.
         </p>
         <p>
-            This experience is helping me develop skills in Python,
-            data analysis, engineering design, and problem-solving.
+            I guided students as they learned Python and worked
+            through the steps of programming a drone. I helped
+            explain code, answer questions, and make programming
+            concepts easier to understand. This gave students an
+            opportunity to connect what they were learning in
+            Python with technology they could see and use.
         </p>
-    </section>
+        <p>
+            Teaching also helped me improve my own understanding
+            of programming. Explaining code to someone else
+            required me to understand the steps and communicate
+            them clearly.
+        </p>
 
- 
-<section>
-    <h2>Nerdvana – Python and Drone Programming</h2>
-    <p>
-        At Nerdvana, I taught students how to code using Python.
-        I helped them learn programming concepts and showed them
-        how to use Python to program drones.
-    </p>
-    <p>
-        Through this experience, I developed my communication,
-        leadership, and problem-solving skills. I also learned
-        how to explain technical concepts in a way that students
-        could understand.
-    </p>
-</section>
+        <p>
+            <a href="images/drone%20Drawing.pdf" target="_blank">
+                View Drone Technical Drawing (PDF)
+            </a>
+        </p>
 
+        <h3>Skills I Practiced</h3>
+        <ul>
+            <li>Python programming</li>
+            <li>Explaining technical ideas</li>
+            <li>Communication and patience</li>
+            <li>Problem-solving</li>
+            <li>Helping students learn through technology</li>
+        </ul>
+    </div>
 
-    <section>
+    <div class="project-card">
         <h2>What I Learned</h2>
         <p>
-            These experiences have helped me understand how engineering
-            concepts are used in real projects. I am learning to work
-            with a team, organize information, and apply technical
-            skills to problems.
+            These experiences have helped me understand that
+            engineering and technology involve more than just
+            knowing how to use a tool. They also require
+            communication, teamwork, testing, and the ability
+            to explain ideas to other people.
         </p>
-    </section>
+    </div>
 </main>
 
-<footer>
-    <p>Kris Kumar | South Texas ISD Science Academy</p>
-</footer>
+<footer><p>© <span class="year"></span> Kris Kumar | Student Portfolio</p></footer>
+<script src="Javascript.js"></script>
 </body>
 </html>

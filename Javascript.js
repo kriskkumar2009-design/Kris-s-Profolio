@@ -1,24 +1,22 @@
 
-// Display the current year in the footer
-
-const yearElements = document.querySelectorAll(".year");
-
-yearElements.forEach(element => {
+document.querySelectorAll(".year").forEach((element) => {
     element.textContent = new Date().getFullYear();
 });
 
-// Welcome message
+const menuButton = document.querySelector(".menu-toggle");
+const navigation = document.querySelector(".nav-links");
 
-console.log("Welcome to Kris Kumar's Portfolio!");
+if (menuButton && navigation) {
+    menuButton.addEventListener("click", () => {
+        const isOpen = navigation.classList.toggle("open");
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+}
 
-// Highlight the current page in the navigation
+const currentPage = window.location.pathname.split("/").pop() || "index.html";
 
-const currentPage = window.location.pathname.split("/").pop();
-
-document.querySelectorAll(".navbar a").forEach(link => {
-    const linkPage = link.getAttribute("href");
-
-    if (linkPage === currentPage) {
+document.querySelectorAll(".nav-links a").forEach((link) => {
+    if (link.getAttribute("href") === currentPage) {
         link.classList.add("active");
     }
 });

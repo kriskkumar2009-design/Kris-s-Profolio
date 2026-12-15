@@ -20,3 +20,10 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
         link.classList.add("active");
     }
 });
+<script>
+document.querySelectorAll(".project-image").forEach(image => {
+    image.addEventListener("click", function () {
+        this.classList.toggle("zoomed");
+    });
+});
+</script>

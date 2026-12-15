@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -31,6 +30,7 @@
     <h1 class="page-title">UTRGV Research</h1>
 
     <section class="project-card">
+
         <h2>AI Robotic Bending Prediction System</h2>
 
         <p>
@@ -48,21 +48,25 @@
         </p>
 
         <h3>Research Question</h3>
+
         <p>
             How can measurement data and initial bending parameters
             be used to predict the final shape of a bent material?
         </p>
 
         <h3>Why This Project Matters</h3>
+
         <p>
             Predicting how a material changes after bending is
             important in manufacturing. Understanding springback
             can help improve bending accuracy and make it easier
             to plan the desired shape before manufacturing.
         </p>
+
     </section>
 
     <section class="project-card">
+
         <h2>Data Collection and Processing</h2>
 
         <p>
@@ -78,16 +82,18 @@
             be used by the prediction system.
         </p>
 
-        <img src="images/Airoboticbendingdata.jpg"
+        <img src="images/Airoboticbendingdata"
              alt="Robotic bending measurement data used in the project"
              class="project-image">
 
         <p class="image-caption">
             Robotic bending measurement data used for processing.
         </p>
+
     </section>
 
     <section class="project-card">
+
         <h2>Python Prediction System</h2>
 
         <p>
@@ -106,16 +112,18 @@
             parameters.
         </p>
 
-        <img src="images/predcition.jpg"
+        <img src="images/predcition"
              alt="Python robotic bending prediction system output"
              class="project-image">
 
         <p class="image-caption">
             Python prediction system and its output.
         </p>
+
     </section>
 
     <section class="project-card">
+
         <h2>Current Progress and Next Steps</h2>
 
         <p>
@@ -138,9 +146,11 @@
             focus on finding the bending parameters needed
             to produce a desired shape.
         </p>
+
     </section>
 
     <section class="project-card">
+
         <h2>What I Have Learned</h2>
 
         <p>
@@ -156,6 +166,7 @@
             programming with mechanical engineering and
             strengthened my problem-solving skills.
         </p>
+
     </section>
 
 </main>
@@ -164,30 +175,5 @@
     <p>Kris Kumar | Student Portfolio</p>
 </footer>
 
-<!-- Image zoom viewer -->
-<div class="image-viewer" id="imageViewer">
-    <img id="viewerImage" src="" alt="Enlarged image">
-</div>
-
-<script>
-document.querySelectorAll("img").forEach(image => {
-    image.addEventListener("click", function () {
-        if (this.id === "viewerImage") return;
-
-        const viewer = document.getElementById("imageViewer");
-        const viewerImage = document.getElementById("viewerImage");
-
-        viewerImage.src = this.src;
-        viewerImage.alt = this.alt;
-        viewer.classList.add("show");
-    });
-});
-
-document.getElementById("imageViewer").addEventListener("click", function () {
-    this.classList.remove("show");
-});
-</script>
-
 </body>
 </html>
-```

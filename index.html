@@ -4,108 +4,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kris Kumar | Student Portfolio</title>
+    <title>Kris Kumar | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Kris Kumar</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="About.html">About Me</a>
-            <a href="Internship.html">Experience</a>
-            <a href="UTRGV-Research.html">UTRGV Research</a>
-            <a href="NASAHUNCH.html">NASA HUNCH</a>
-            <a href="Projects.html">Projects & Skills</a>
-            <a href="Resume.html">Resume & Activities</a>
-            <a href="Updates.html">Update Log</a>
-        </nav>
-    </header>
+<header>
+    <nav class="navbar">
+        <a class="logo" href="index.html">Kris Kumar</a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About Me</a></li>
+            <li><a href="Internship.html">Experience</a></li>
+            <li><a href="UTRGV-Research.html">UTRGV Research</a></li>
+            <li><a href="NASAHUNCH.html">NASA HUNCH</a></li>
+            <li><a href="Skills.html">Projects & Skills</a></li>
+            <li><a href="Resume.html">Resume</a></li>
+            <li><a href="Activities.html">Activities</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
 
-    <main>
+<main class="hero">
+    <div class="hero-content">
+        <p class="welcome">STUDENT ENGINEERING PORTFOLIO</p>
+        <h1>Hello, I'm <span>Kris Kumar</span></h1>
+        <h2>High School Student | Interested in Civil Engineering</h2>
 
-        <section class="introduction">
-            <div>
-                <h2>Welcome to My Portfolio</h2>
-                <h3>I'm Kris Kumar.</h3>
-                <p>
-                    I am an 11th-grade student at South Texas ISD Science Academy
-                    with an interest in engineering and technology.
-                </p>
-            </div>
+        <p class="intro">
+            I am a student at South Texas ISD Science Academy.
+            I am interested in civil engineering, manufacturing,
+            and technology. I enjoy learning how things work and
+            using what I learn to solve problems.
+            Through my experiences with UTRGV, NASA HUNCH,
+            robotics, and Nerdvana, I have developed skills in
+            programming, teamwork, research, and engineering design.
+            I am currently working on a robotic bending prediction
+            project and a NASA HUNCH locker design. After high school,
+            I am considering Texas A&M University and plan to study
+            civil engineering.
+        </p>
 
-            <img src="images/KrisImage.png"
-                 alt="Portrait of Kris Kumar">
-        </section>
+        <a href="About.html" class="main-button">More About Me</a>
+    </div>
 
-        <section>
-            <h2>About Me</h2>
-            <p>
-                I am interested in learning how engineering can be used to solve
-                real-world problems. I am currently exploring engineering through
-                my work with the UTRGV Institute for Advanced Manufacturing and
-                NASA HUNCH. At UTRGV, I am working with a team on a robotic bending
-                project. I am learning how to use Python and engineering data to
-                study how materials bend and change shape. Through NASA HUNCH, I
-                am helping develop a storage solution designed around the needs
-                of astronauts. These experiences have helped me learn more about
-                teamwork, research, design, and problem-solving. I enjoy learning
-                new skills and applying them to projects instead of only studying
-                them in class. I am also interested in civil engineering,
-                especially how roads, bridges, and other structures are planned
-                and built. After high school, I am considering Texas A&M University
-                to continue my education in engineering. My long-term goal is to
-                build a career where I can use engineering to create useful
-                solutions and make a positive impact in my community.
-            </p>
-        </section>
+    <div class="hero-image">
+        <img src="images/KrisImage.png" alt="Portrait of Kris Kumar">
+    </div>
+</main>
 
-        <section>
-            <h2>Three Words That Describe Me</h2>
+<section class="words-section">
+    <h2>Three Words That Describe Me</h2>
 
-            <div class="qualities">
-                <div>
-                    <h3>Adaptable</h3>
-                    <p>
-                        I have had to learn new tools and concepts while working
-                        on my robotic bending project.
-                    </p>
-                </div>
+    <div class="word-container">
+        <div class="word-card">
+            <h3>Curious</h3>
+            <p>I enjoy asking questions and learning how things work through projects and research.</p>
+        </div>
 
-                <div>
-                    <h3>Curious</h3>
-                    <p>
-                        I enjoy researching how engineering systems work and
-                        learning about new technologies.
-                    </p>
-                </div>
+        <div class="word-card">
+            <h3>Studious</h3>
+            <p>I work to improve my knowledge through school, programming, and engineering activities.</p>
+        </div>
 
-                <div>
-                    <h3>Problem-Solving</h3>
-                    <p>
-                        I use Python and project data to explore ways to predict
-                        how a material will bend.
-                    </p>
-                </div>
-            </div>
-        </section>
+        <div class="word-card">
+            <h3>Responsible</h3>
+            <p>I value responsibility and have contributed to school and community activities.</p>
+        </div>
+    </div>
+</section>
 
-        <section>
-            <h2>College and Career Goals</h2>
-            <p>
-                I am considering Texas A&M University and plan to pursue
-                engineering. I am especially interested in civil engineering
-                and hope to work on projects involving infrastructure and
-                community development.
-            </p>
-        </section>
+<section class="interests-section">
+    <h2>My Main Interests</h2>
 
-    </main>
+    <div class="interest-container">
+        <div class="interest-card">
+            <h3>Civil Engineering</h3>
+            <p>I am interested in how structures and systems are planned and designed.</p>
+        </div>
 
-    <footer>
-        <p>Kris Kumar | South Texas ISD Science Academy</p>
-    </footer>
+        <div class="interest-card">
+            <h3>Technology</h3>
+            <p>I enjoy programming, robotics, CAD, and learning about new technology.</p>
+        </div>
 
+        <div class="interest-card">
+            <h3>Engineering Projects</h3>
+            <p>I enjoy working with others to develop ideas and solve practical problems.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© <span class="year"></span> Kris Kumar | Student Portfolio</p>
+</footer>
+
+<script src="Javascript.js"></script>
 </body>
 </html>

@@ -4,74 +4,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me | About me</title>
+    <title>About Me | Kris Kumar</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-    <h1>Kris Kumar</h1>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="About.html">About Me</a>
-        <a href="Internship.html">Experience</a>
-        <a href="UTRGV-Research.html">UTRGV Research</a>
-        <a href="NASAHUNCH.html">NASA HUNCH</a>
-        <a href="Projects.html">Projects & Skills</a>
-        <a href="Resume.html">Resume & Activities</a>
-        <a href="Updates.html">Update Log</a>
+    <nav class="navbar">
+        <a class="logo" href="index.html">Kris Kumar</a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About Me</a></li>
+            <li><a href="Internship.html">Experience</a></li>
+            <li><a href="UTRGV-Research.html">UTRGV Research</a></li>
+            <li><a href="NASAHUNCH.html">NASA HUNCH</a></li>
+            <li><a href="Skills.html">Projects & Skills</a></li>
+            <li><a href="Resume.html">Resume</a></li>
+            <li><a href="Activities.html">Activities</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
     </nav>
 </header>
 
-<main>
-    <section>
-        <h2>About Me</h2>
-        <p>
-            I am an 11th-grade student at South Texas ISD Science Academy.
-            I enjoy learning about engineering, technology, and how ideas
-            can be turned into real projects. I like working with others,
-            learning new skills, and finding ways to solve problems.
-        </p>
-    </section>
+<main class="section">
+    <h1 class="page-title">About Me</h1>
 
-    <section>
-        <h2>My Interests</h2>
+    <div class="project-card">
+        <h2>Who I Am</h2>
         <p>
-            My main academic interest is engineering, especially civil
-            engineering. I am interested in how roads, bridges, buildings,
-            and other infrastructure are designed and developed. I also
-            enjoy technology and hands-on projects that allow me to apply
-            what I learn.
+            I am a student at South Texas ISD Science Academy with
+            an interest in engineering, technology, and problem-solving.
+            I enjoy learning how things work and using what I learn
+            to create or improve projects. Outside of school, I enjoy
+            video games and taking care of my garden.
         </p>
-    </section>
+    </div>
 
-    <section>
-        <h2>My Strengths and Values</h2>
-        <p>
-            Some of my strengths are teamwork, adaptability, communication,
-            and problem-solving. I value learning from others, being
-            responsible for my work, and continuing to improve when I
-            face something new.
-        </p>
-    </section>
+    <div class="project-card">
+        <h2>Three Words That Describe Me</h2>
+        <div class="three-words">
+            <div>
+                <h3>Curious</h3>
+                <p>I ask questions and enjoy learning how engineering
+                systems, technology, and designs work.</p>
+            </div>
+            <div>
+                <h3>Adaptable</h3>
+                <p>I adjust to new challenges and learn unfamiliar
+                tools when working on projects.</p>
+            </div>
+            <div>
+                <h3>Responsible</h3>
+                <p>I value completing my responsibilities and
+                contributing to my school and community.</p>
+            </div>
+        </div>
+    </div>
 
-    <section>
-        <h2>My Educational Goals</h2>
+    <div class="project-card">
+        <h2>Interests and Strengths</h2>
         <p>
-            I plan to continue my education after high school. I am
-            considering Texas A&M University and exploring engineering
-            as my field of study. I want to build a strong foundation
-            in math, science, and technical skills.
+            My main interests include civil engineering, manufacturing,
+            robotics, programming, and technology. My strengths include
+            teamwork, problem-solving, adaptability, communication,
+            research, and time management. I am continuing to develop
+            my technical experience with Python, Java, and CAD.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h2>Education and Goals</h2>
+        <p>
+            I attend South Texas ISD Science Academy and expect to
+            graduate in May 2028. My short-term goal is to keep
+            improving my engineering and programming skills through
+            school, research, and hands-on projects.
         </p>
         <p>
-            In the future, I hope to pursue a career in engineering and
-            contribute to projects that improve communities and everyday
-            life.
+            I am considering Texas A&M University and plan to study
+            civil engineering. In the future, I hope to work on
+            engineering projects that solve real-world problems.
         </p>
-    </section>
+    </div>
 </main>
 
-<footer>
-    <p>Kris Kumar | South Texas ISD Science Academy</p>
-</footer>
+<footer><p>© <span class="year"></span> Kris Kumar | Student Portfolio</p></footer>
+<script src="Javascript.js"></script>
 </body>
 </html>

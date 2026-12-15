@@ -8,142 +8,69 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-    <nav class="navbar">
-        <a class="logo" href="index.html">Kris Kumar</a>
-        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-        <ul class="nav-links">
-              <li><a href="index.html">Home</a></li>
+
+<nav class="navbar">
+    <a class="logo" href="index.html">Kris Kumar</a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
         <li><a href="About.html">About Me</a></li>
         <li><a href="Internship.html">Experience</a></li>
         <li><a href="UTRGV-Research.html">UTRGV Research</a></li>
         <li><a href="NASAHUNCH.html">NASA HUNCH</a></li>
         <li><a href="Projects.html">Projects & Skills</a></li>
         <li><a href="Resume.html">Resume</a></li>
-        </ul>
-    </nav>
-</header>
+    </ul>
+</nav>
 
-<main class="section">
-    <h1 class="page-title">UTRGV Research</h1>
+<main class="page-container">
+    <h1>UTRGV Research</h1>
 
-    <div class="project-card">
+    <section class="content-card">
         <h2>AI Robotic Bending Prediction System</h2>
-        <p>
-            My project with the UTRGV Institute for Advanced
-            Manufacturing focuses on creating a Python system
-            for forward design in robotic bending. The goal is
-            to use existing measurement data to predict the
-            springback profile and relaxed configuration of
-            a bent part.
-        </p>
-        <p>
-            The system uses input parameters such as initial
-            displacement and offset. It is being developed
-            to estimate results for values that may fall
-            between the measurements already provided.
-        </p>
-    </div>
 
-    <div class="project-card">
-        <h2>Understanding the Data</h2>
         <p>
-            The original data contains measurements at different
-            locations along the part. It is organized by offset
-            from the center and initial displacement values.
-            The data includes unloaded-shape measurements and
-            springback-profile measurements.
-        </p>
-
-        <img src="images/Airoboticbendingdata.png"
-             alt="Spreadsheet showing robotic bending measurements by location, offset, and initial displacement"
-             class="project-image">
-
-        <p class="image-caption">
-            Example of the robotic bending measurement data used
-            in the project.
+            I am developing a Python system for a robotic bending project
+            through the UTRGV Institute for Advanced Manufacturing.
+            The goal is to use measurement data to predict the relaxed
+            shape of a material after bending.
         </p>
 
         <p>
-            The processed dataset contains 10,808 measurements,
-            193 locations, 7 offsets, and 4 initial displacement
-            values. The two profile types in the processed data
-            are Unloaded Shape and Springback Profile.
-        </p>
-    </div>
-
-    <div class="project-card">
-        <h2>Python Program</h2>
-        <p>
-            I use Python to process the measurements and develop
-            the prediction system. The program allows me to enter
-            an initial displacement and offset and generate
-            predicted profile values along the part.
+            The dataset contains 10,808 measurements, 193 locations,
+            7 offsets, and 4 initial displacement values. The system
+            currently focuses on forward design and predicting
+            springback and relaxed configurations.
         </p>
 
-        <img src="images/Airoboticbendingcode.png"
-             alt="Visual Studio Code showing the Python robotic bending prediction program"
-             class="project-image">
+        <h3>Original Bending Data</h3>
+        <img
+            src="images/Airoboticbendingdata.png"
+            alt="Robotic bending measurement data"
+            class="project-image"
+        >
 
-        <p class="image-caption">
-            Python development work in Visual Studio Code.
-        </p>
-    </div>
+        <h3>Python Prediction System</h3>
+        <img
+            src="images/AIRoboticBendingCode.png"
+            alt="Python code for the robotic bending prediction system"
+            class="project-image"
+        >
 
-    <div class="project-card">
-        <h2>Research Question</h2>
-        <p>
-            How can a Python prediction model use initial
-            displacement and offset values to estimate the
-            springback profile and relaxed configuration
-            of a bent part?
-        </p>
-    </div>
-
-    <div class="project-card">
-        <h2>Methods and Tools</h2>
+        <h3>Current Goals</h3>
         <ul>
-            <li>Work with the provided robotic bending data.</li>
-            <li>Organize measurements by location, offset, and initial displacement.</li>
-            <li>Process the data using Python.</li>
-            <li>Train and test a prediction model.</li>
-            <li>Enter input values and review the predicted profiles.</li>
-            <li>Compare predictions with available measurements.</li>
+            <li>Predict relaxed configurations and springback.</li>
+            <li>Calculate bending angles and curvature.</li>
+            <li>Determine the radius and maximum height of a curve.</li>
+            <li>Identify where a straight section transitions into a curve.</li>
         </ul>
-        <p><strong>Tools:</strong> Python, Visual Studio Code, CSV data, and a prediction model.</p>
-    </div>
-
-    <div class="project-card">
-        <h2>Current Progress and Next Steps</h2>
-        <p>
-            I have processed the provided data and developed
-            a working forward-design prediction program.
-            I am continuing to improve the program and its outputs.
-        </p>
-        <p>
-            My next development goals include adding more information
-            about the predicted curve, such as its angle, curvature,
-            radius, and maximum height. I also want the program
-            to identify where the straight section transitions
-            into the curved section.
-        </p>
-        <p class="status-note">
-            Project status: Forward-design development in progress.
-        </p>
-    </div>
-
-    <div class="project-card">
-        <h2>What I Am Learning</h2>
-        <p>
-            This project is helping me learn how engineering data
-            can be used in programming and prediction. I am gaining
-            experience with Python, data processing, model testing,
-            and explaining technical results.
-        </p>
-    </div>
+    </section>
 </main>
 
-<footer><p>© <span class="year"></span> Kris Kumar | Student Portfolio</p></footer>
+<footer>
+    <p>© 2026 Kris Kumar</p>
+</footer>
+
 <script src="Javascript.js"></script>
 </body>
 </html>

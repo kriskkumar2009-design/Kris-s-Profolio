@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,6 +12,10 @@
     <nav class="navbar">
         <a href="index.html" class="logo">Kris Kumar</a>
 
+        <button class="menu-toggle" type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="About.html">About Me</a></li>
@@ -25,109 +28,119 @@
     </nav>
 </header>
 
-<main>
+<main class="section">
 
-    <section class="resume-section">
-        <h2>Resume</h2>
+    <h1 class="page-title">Resume & Activities</h1>
+
+    <section class="content-card">
+        <h2>My Resume</h2>
         <p>
-            My resume includes my education, skills, projects,
-            certifications, and volunteer experience.
+            My resume includes my education, technical skills,
+            projects, certifications, activities, and volunteer experience.
         </p>
-        <a class="resume-link" href="images/Kris_Kumar_Resume_Email_Only.pdf" target="_blank">
+
+        <a class="resume-link"
+           href="images/Kris_Kumar_Resume_Email_Only.pdf"
+           target="_blank">
             View Resume (PDF)
         </a>
     </section>
 
-    <section class="resume-section">
+    <section class="content-card">
         <h2>Education</h2>
         <h3>South Texas ISD Science Academy</h3>
         <p>Expected Graduation: May 2028</p>
+        <p>Interested in pursuing Civil Engineering.</p>
     </section>
 
-    <section class="resume-section">
-        <h2>Skills</h2>
-        <div class="resume-skills">
-            <span>Python Programming</span>
-            <span>Java Programming</span>
-            <span>Research</span>
-            <span>Project Development</span>
-            <span>Problem Solving</span>
-            <span>Teamwork</span>
-            <span>Communication</span>
-            <span>Adaptability</span>
-            <span>Time Management</span>
+    <section class="content-card">
+        <h2>Technical and Professional Skills</h2>
+
+        <div class="skills-grid">
+            <div class="skill">Python Programming</div>
+            <div class="skill">Java Programming</div>
+            <div class="skill">Research</div>
+            <div class="skill">Project Development</div>
+            <div class="skill">Problem Solving</div>
+            <div class="skill">Teamwork</div>
+            <div class="skill">Communication</div>
+            <div class="skill">Adaptability</div>
+            <div class="skill">Time Management</div>
         </div>
     </section>
 
-    <section class="resume-section">
+    <section class="content-card">
         <h2>Certifications & Memberships</h2>
-        <p>Certified Java Developer — Level 1</p>
-        <p>National Honor Society — Member, 2026</p>
-        <p>National Junior Honor Society — Member, 2023–2024</p>
+
+        <div class="project-entry">
+            <h3>Certified Java Developer — Level 1</h3>
+        </div>
+
+        <div class="project-entry">
+            <h3>National Honor Society</h3>
+            <p>Member | 2026</p>
+        </div>
+
+        <div class="project-entry">
+            <h3>National Junior Honor Society</h3>
+            <p>Member | 2023–2024</p>
+        </div>
     </section>
 
-    <section class="resume-section">
+    <section class="content-card">
         <h2>Activities</h2>
 
-        <h3>Robotics</h3>
-        <p>Member | 2024–2026</p>
+        <div class="project-entry">
+            <h3>Robotics</h3>
+            <p>Member | 2024–2026</p>
+        </div>
 
-        <h3>Golf</h3>
-        <p>Participant | Second Semester, 2026</p>
+        <div class="project-entry">
+            <h3>Golf</h3>
+            <p>Participant | Second Semester, 2026</p>
+        </div>
     </section>
 
-    <section class="resume-section">
+    <section class="content-card">
         <h2>Volunteer Experience</h2>
+
         <h3>Gujarati Samaj of the Rio Grande Valley (GRSGV)</h3>
         <p>Volunteer | November 2024–Present</p>
+
         <ul>
             <li>Assisted community members and helped connect them with resources.</li>
             <li>Supported community activities and events.</li>
             <li>Helped with donation drives and food bank operations.</li>
         </ul>
+
         <p>
             This experience helped me develop teamwork, communication,
             and responsibility while supporting my community.
         </p>
     </section>
 
-    <section class="resume-section">
+    <section class="content-card">
         <h2>Languages</h2>
-        <p>English — Advanced</p>
+        <div class="skills-grid">
+            <div class="skill">English — Advanced</div>
+        </div>
     </section>
 
-    <section class="resume-section">
+    <section class="content-card">
         <h2>Contact</h2>
-        <p>Professional inquiries can be made through my school-approved contact process.</p>
+        <p>
+            Professional inquiries can be made through my
+            school-approved contact process.
+        </p>
     </section>
 
 </main>
 
 <footer>
-    <p>Kris Kumar | Student Portfolio</p>
+    <p>© <span class="year"></span> Kris Kumar | Student Portfolio</p>
 </footer>
-    <!-- IMAGE ZOOM -->
-<div class="image-viewer" id="imageViewer">
-    <img id="viewerImage" src="" alt="">
-</div>
 
-<script>
-document.querySelectorAll("img").forEach(img => {
-    img.addEventListener("click", function () {
-        const viewer = document.getElementById("imageViewer");
-        const enlargedImage = document.getElementById("viewerImage");
-
-        enlargedImage.src = this.src;
-        enlargedImage.alt = this.alt;
-        viewer.classList.add("show");
-    });
-});
-
-document.getElementById("imageViewer").addEventListener("click", function () {
-    this.classList.remove("show");
-});
-</script>
-
+<script src="Javascript.js"></script>
 
 </body>
 </html>

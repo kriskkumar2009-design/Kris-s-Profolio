@@ -1,4 +1,4 @@
-```css
+
 /* GENERAL */
 * {
     margin: 0;
@@ -66,6 +66,7 @@ header {
     padding: 7px 12px;
     border-radius: 5px;
     font-size: 20px;
+    cursor: pointer;
 }
 
 /* MAIN CONTENT */
@@ -223,6 +224,34 @@ main {
     color: #666;
 }
 
+/* SIDE-BY-SIDE NERDVANA PHOTOS */
+.photo-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.photo-item {
+    flex: 1 1 250px;
+    max-width: 320px;
+    text-align: center;
+}
+
+.photo-item .project-image {
+    width: 100%;
+    max-width: 300px;
+    height: 180px;
+    object-fit: contain;
+    margin: 0 auto 10px;
+}
+
+.photo-item .image-caption {
+    margin-bottom: 12px;
+}
+
 /* HOME PAGE WORDS AND INTERESTS */
 .words-section,
 .interests-section {
@@ -345,7 +374,39 @@ footer {
     font-size: 13px;
 }
 
-/* TABLET AND MOBILE */
+/* IMAGE ZOOM */
+.project-image,
+.resume-image,
+.hero-image img {
+    cursor: zoom-in;
+}
+
+.image-viewer {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 99999;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.image-viewer.show {
+    display: flex;
+    cursor: zoom-out;
+}
+
+.image-viewer img {
+    max-width: 90%;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+/* TABLET */
 @media (max-width: 800px) {
     .menu-toggle {
         display: block;
@@ -378,6 +439,18 @@ footer {
     }
 }
 
+/* MOBILE */
+@media (max-width: 600px) {
+    .photo-row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .photo-item {
+        width: 100%;
+    }
+}
+
 @media (max-width: 500px) {
     main {
         padding: 0 14px;
@@ -390,72 +463,5 @@ footer {
 
     .page-title {
         font-size: 25px;
-    }
-}
-
-/* IMAGE ZOOM */
-.project-image,
-.resume-image,
-.hero-image img {
-    cursor: zoom-in;
-}
-
-.image-viewer {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.9);
-    z-index: 99999;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-}
-
-.image-viewer.show {
-    display: flex;
-    cursor: zoom-out;
-}
-
-.image-viewer img {
-    max-width: 90%;
-    max-height: 90vh;
-    width: auto;
-    height: auto;
-    object-fit: contain;
-    border-radius: 6px;
-}
-```
-/* Side-by-side Nerdvana photos */
-.photo-row {
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 25px;
-    flex-wrap: wrap;
-    margin: 20px 0;
-}
-
-.photo-item {
-    flex: 1 1 250px;
-    max-width: 320px;
-    text-align: center;
-}
-
-.photo-item .project-image {
-    width: 100%;
-    max-width: 300px;
-    height: 180px;
-    object-fit: contain;
-    margin: 0 auto 10px;
-}
-
-@media (max-width: 600px) {
-    .photo-row {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .photo-item {
-        width: 100%;
     }
 }

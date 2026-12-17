@@ -8,18 +8,23 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
 <header>
     <nav class="navbar">
         <a class="logo" href="index.html">Kris Kumar</a>
-        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <button class="menu-toggle" type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+
         <ul class="nav-links">
-              <li><a href="index.html">Home</a></li>
-        <li><a href="About.html">About Me</a></li>
-        <li><a href="Internship.html">Experience</a></li>
-        <li><a href="UTRGV-Research.html">UTRGV Research</a></li>
-        <li><a href="NASAHUNCH.html">NASA HUNCH</a></li>
-        <li><a href="Projects.html">Projects & Skills</a></li>
-        <li><a href="Resume.html">Resume</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About Me</a></li>
+            <li><a href="Internship.html">Experience</a></li>
+            <li><a href="UTRGV-Research.html">UTRGV Research</a></li>
+            <li><a href="NASAHUNCH.html" class="active">NASA HUNCH</a></li>
+            <li><a href="Projects.html">Projects & Skills</a></li>
+            <li><a href="Resume.html">Resume</a></li>
         </ul>
     </nav>
 </header>
@@ -29,6 +34,7 @@
 
     <div class="project-card">
         <h2>Project Overview</h2>
+
         <p>
             I am part of a NASA HUNCH PAE² team working on the
             LunarLink Locker project. Our team is developing
@@ -36,6 +42,7 @@
             parts. The design includes features such as pins,
             clips, latches, and a handle.
         </p>
+
         <p>
             My teammates are Jeremiah Collado and Alexander Gomez.
             We work together to develop the design and prepare
@@ -44,7 +51,20 @@
     </div>
 
     <div class="project-card">
+        <h2>Team Presentation</h2>
+
+        <img src="images/nasahunch.jpg"
+             alt="My NASA HUNCH team presenting the LunarLink Locker project to a NASA HUNCH judge"
+             class="project-image">
+
+        <p class="image-caption">
+            Our team presenting the LunarLink Locker project with our professor.
+        </p>
+    </div>
+
+    <div class="project-card">
         <h2>3D CAD Model</h2>
+
         <p>
             Our CAD model shows the overall locker structure,
             including its lid, handle, hinges, and outer panels.
@@ -56,11 +76,14 @@
              alt="Three-dimensional CAD model of the LunarLink Locker"
              class="project-image">
 
-        <p class="image-caption">3D CAD model of the LunarLink Locker.</p>
+        <p class="image-caption">
+            3D CAD model of the LunarLink Locker.
+        </p>
     </div>
 
     <div class="project-card">
         <h2>Project Poster Board</h2>
+
         <p>
             We also prepared a poster board to display information
             about our project and communicate the design to others.
@@ -72,11 +95,14 @@
              alt="LunarLink Locker project presentation poster board"
              class="project-image">
 
-        <p class="image-caption">Our LunarLink Locker project poster board.</p>
+        <p class="image-caption">
+            Our LunarLink Locker project poster board.
+        </p>
     </div>
 
     <div class="project-card">
         <h2>My Role: Mechanical Design and CAD</h2>
+
         <p>
             My main focus is mechanical design and CAD. I contribute
             to developing the locker design and thinking about how
@@ -87,6 +113,7 @@
 
     <div class="project-card">
         <h2>Project Progress</h2>
+
         <p>
             Our team has completed the CAD design and is working
             toward the prototype stage. The next steps involve
@@ -97,6 +124,7 @@
 
     <div class="project-card">
         <h2>What I Have Learned</h2>
+
         <p>
             This project has helped me practice CAD, teamwork,
             engineering design, and problem-solving. It has also
@@ -106,9 +134,13 @@
     </div>
 </main>
 
-<footer><p>© <span class="year"></span> Kris Kumar | Student Portfolio</p></footer>
+<footer>
+    <p>© <span class="year"></span> Kris Kumar | Student Portfolio</p>
+</footer>
+
 <script src="Javascript.js"></script>
-    <!-- IMAGE ZOOM -->
+
+<!-- IMAGE ZOOM -->
 <div class="image-viewer" id="imageViewer">
     <img id="viewerImage" src="" alt="">
 </div>
